@@ -8,7 +8,6 @@ class SalaryIncrement
 		Scanner scan=new Scanner(System.in);
 		System.out.println("Enter Your Salary : ");
 		double salary=scan.nextDouble();
-
 		System.out.println("Enter Your Score : ");
 		int score =scan.nextInt();
 
